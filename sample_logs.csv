@@ -1,0 +1,6 @@
+timestamp,source_ip,destination_asset_id,event_type,raw_data
+2025-11-19T10:00:00,192.168.1.50,1,login_attempt,Failed login from internal subnet
+2025-11-19T10:05:00,203.0.113.42,3,scan,Port scan detected on port 80
+2025-11-19T10:10:00,198.51.100.12,3,api_call,Unauthorized API access attempt
+2025-11-19T10:15:00,203.0.113.42,2,login_attempt,SSH login attempt root
+2025-11-19T10:20:00,198.51.100.12,1,scan,Nmap scan signature detected
